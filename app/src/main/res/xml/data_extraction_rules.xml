@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="file" path="pieces/" />
+        <include domain="sharedpref" path="practice.xml" />
+        <include domain="sharedpref" path="studio.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="file" path="pieces/" />
+        <include domain="sharedpref" path="practice.xml" />
+        <include domain="sharedpref" path="studio.xml" />
+    </device-transfer>
+</data-extraction-rules>

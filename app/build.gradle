@@ -1,0 +1,78 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace = 'com.hui.littlepiano'
+    compileSdk = 36
+    ndkVersion = '28.2.13676358'
+    buildFeatures {
+        prefab = true
+    }
+    externalNativeBuild {
+        cmake {
+            path = file('src/main/cpp/CMakeLists.txt')
+            version = '3.22.1'
+        }
+    }
+
+    bundle { language { enableSplit = false } }
+
+    defaultConfig {
+        applicationId = 'com.hui.littlepiano'
+        minSdk = 24
+        targetSdk = 36
+        versionCode = 12
+        versionName = '3.5'
+        testInstrumentationRunner = 'androidx.test.runner.AndroidJUnitRunner'
+        externalNativeBuild {
+            cmake {
+                arguments '-DANDROID_STL=c++_shared'
+            }
+        }
+    }
+    signingConfigs {
+        release {
+            storeFile = file(System.getenv('LITTLEPIANO_STORE_FILE') ?: 'apkkey.jks')
+            storePassword = System.getenv('LITTLEPIANO_STORE_PASSWORD')
+            keyAlias = System.getenv('LITTLEPIANO_KEY_ALIAS')
+            keyPassword = System.getenv('LITTLEPIANO_KEY_PASSWORD')
+            enableV1Signing = true
+            enableV2Signing = true
+        }
+    }
+    buildTypes {
+        release { signingConfig = signingConfigs.release }
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}
+
+// AGP otherwise produces an unsigned release when signing fields are absent.
+// Validate the execution graph so aggregate tasks such as `build` cannot bypass this check.
+gradle.taskGraph.whenReady { graph ->
+    def releaseTasks = ['assembleRelease', 'bundleRelease', 'packageRelease', 'packageReleaseBundle', 'signReleaseBundle']
+    if (graph.allTasks.any { it.project == project && it.name in releaseTasks }) {
+        def required = ['LITTLEPIANO_STORE_PASSWORD', 'LITTLEPIANO_KEY_ALIAS', 'LITTLEPIANO_KEY_PASSWORD']
+        def missing = required.findAll { !System.getenv(it) }
+        if (!missing.isEmpty()) throw new GradleException('Release signing requires environment variables: ' + missing.join(', '))
+    }
+}
+
+dependencies {
+    implementation 'com.google.oboe:oboe:1.10.0'
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test:runner:1.6.2'
+    androidTestImplementation 'androidx.test:core:1.6.1'
+    androidTestImplementation 'androidx.test.ext:junit:1.2.1'
+    androidTestImplementation 'org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.7.3'
+    androidTestImplementation 'androidx.tracing:tracing:1.2.0'
+    androidTestImplementation 'androidx.annotation:annotation-jvm:1.8.1'
+}
+
+
+
+
+

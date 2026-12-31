@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.22.1)
+project(pianovoice LANGUAGES CXX)
+find_package(oboe REQUIRED CONFIG)
+add_library(pianovoice SHARED Engine.cpp)
+target_compile_features(pianovoice PRIVATE cxx_std_17)
+target_compile_options(pianovoice PRIVATE -O2 -Wall -Wextra)
+target_link_libraries(pianovoice PRIVATE oboe::oboe log android)

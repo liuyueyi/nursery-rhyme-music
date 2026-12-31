@@ -1,0 +1,37 @@
+Klavier
+Versilian Community Sample Library (VCSL)
+Grand Piano, Steinway B · NoSus · Close
+https://github.com/sgossner/VCSL
+CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Gitarre, Geige
+Lawrence Fritts / University of Iowa Electronic Music Studios
+Musical Instrument Samples (MIS)
+https://theremin.music.uiowa.edu/mis.html
+Die Bibliothek erlaubt die Verwendung der Aufnahmen in Projekten.
+
+Suona, Dizi, Xiao
+Zhen Li, Hao Zhou, Shusong Xing, Binhui Wang (2023)
+China traditional music instrument dataset (FolkMusic)
+https://doi.org/10.5281/zenodo.8012071
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+Soloauszüge aus audio_ID.mp3 mit Überblendung. suona 1013, 1133, 358, 250, 1127, 1128, dizi 1293, 377, 579, dongxiao 641, 1011, 1013, 64, 1010, 637, 1015.
+
+Für acht Tasten zugeschnitten, in Mono umgewandelt, neu abgetastet, transponiert und in der Lautstärke angepasst. Trommel, Spieluhr und Marimba sind synthetisch.
+
+Audio-Engine
+Google Oboe 1.10.0 · Apache 2.0
+https://github.com/google/oboe
+Oboe- und LLVM-Lizenzen liegen in den App-Ressourcen.
+
+
+
+Dizi 6 und 7 verwenden DiZi Chinese Flute Sample 2.aif von Gorgoroth6669 (CC0 1.0), zugeschnitten, gestimmt und überblendet. https://freesound.org/people/Gorgoroth6669/sounds/108242/
+
+八音简谱 · Zephyr · CC BY-SA 4.0
+https://ld246.com/article/1565622691312
+https://creativecommons.org/licenses/by-sa/4.0/
+上学歌 · 丢手绢 · 小兔子乖乖 · 拔萝卜 · 数鸭子 · 一分钱 · 海鸥
+八键简编、分句、节奏改编 / Adapted phrasing and rhythm for eight keys · CC BY-SA 4.0

@@ -1,0 +1,37 @@
+피아노
+Versilian Community Sample Library (VCSL)
+Grand Piano, Steinway B · NoSus · Close
+https://github.com/sgossner/VCSL
+CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+
+기타, 바이올린
+Lawrence Fritts / University of Iowa Electronic Music Studios
+Musical Instrument Samples (MIS)
+https://theremin.music.uiowa.edu/mis.html
+이 라이브러리는 프로젝트에 녹음을 사용할 수 있도록 허용합니다.
+
+쒀나, 디즈, 퉁소
+Zhen Li, Hao Zhou, Shusong Xing, Binhui Wang (2023)
+China traditional music instrument dataset (FolkMusic)
+https://doi.org/10.5281/zenodo.8012071
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+audio_ID.mp3 독주 일부를 크로스페이드로 연결했습니다. suona 1013, 1133, 358, 250, 1127, 1128, dizi 1293, 377, 579, dongxiao 641, 1011, 1013, 64, 1010, 637, 1015.
+
+여덟 건반에 맞게 자르기, 모노 변환, 리샘플링, 음높이와 음량 조절 및 페이드를 적용했습니다. 드럼, 오르골, 마림바는 합성음입니다.
+
+오디오 엔진
+Google Oboe 1.10.0 · Apache 2.0
+https://github.com/google/oboe
+Oboe와 LLVM 라이선스는 앱 assets에 있습니다.
+
+
+
+디즈 6, 7번은 Gorgoroth6669의 DiZi Chinese Flute Sample 2.aif(CC0 1.0)를 잘라 조율하고 페이드를 적용했습니다. https://freesound.org/people/Gorgoroth6669/sounds/108242/
+
+八音简谱 · Zephyr · CC BY-SA 4.0
+https://ld246.com/article/1565622691312
+https://creativecommons.org/licenses/by-sa/4.0/
+上学歌 · 丢手绢 · 小兔子乖乖 · 拔萝卜 · 数鸭子 · 一分钱 · 海鸥
+八键简编、分句、节奏改编 / Adapted phrasing and rhythm for eight keys · CC BY-SA 4.0

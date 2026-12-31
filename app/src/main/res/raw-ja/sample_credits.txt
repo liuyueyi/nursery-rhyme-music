@@ -1,0 +1,37 @@
+ピアノ
+Versilian Community Sample Library (VCSL)
+Grand Piano, Steinway B · NoSus · Close
+https://github.com/sgossner/VCSL
+CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+
+ギター、バイオリン
+Lawrence Fritts / University of Iowa Electronic Music Studios
+Musical Instrument Samples (MIS)
+https://theremin.music.uiowa.edu/mis.html
+音源ライブラリは各種プロジェクトでの利用を許可しています。
+
+チャルメラ、笛子、簫
+Zhen Li, Hao Zhou, Shusong Xing, Binhui Wang (2023)
+China traditional music instrument dataset (FolkMusic)
+https://doi.org/10.5281/zenodo.8012071
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+audio_番号.mp3 の独奏部分を抜粋し、クロスフェードで音を延ばしています。suona 1013, 1133, 358, 250, 1127, 1128，dizi 1293, 377, 579，dongxiao 641, 1011, 1013, 64, 1010, 637, 1015.
+
+8鍵に合わせて切り出し、モノラル化、リサンプリング、移調、音量調整、フェード処理を行いました。ドラム、オルゴール、マリンバは合成音です。
+
+オーディオエンジン
+Google Oboe 1.10.0 · Apache 2.0
+https://github.com/google/oboe
+Oboe と LLVM のライセンスはアプリの assets に収録しています。
+
+
+
+笛子の6、7鍵は Gorgoroth6669 の DiZi Chinese Flute Sample 2.aif（CC0 1.0）を切り出し、調律とフェード処理を行いました。https://freesound.org/people/Gorgoroth6669/sounds/108242/
+
+八音简谱 · Zephyr · CC BY-SA 4.0
+https://ld246.com/article/1565622691312
+https://creativecommons.org/licenses/by-sa/4.0/
+上学歌 · 丢手绢 · 小兔子乖乖 · 拔萝卜 · 数鸭子 · 一分钱 · 海鸥
+八键简编、分句、节奏改编 / Adapted phrasing and rhythm for eight keys · CC BY-SA 4.0

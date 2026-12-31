@@ -1,0 +1,37 @@
+鋼琴
+Versilian Community Sample Library (VCSL)
+Grand Piano, Steinway B · NoSus · Close
+https://github.com/sgossner/VCSL
+CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+
+吉他、小提琴
+Lawrence Fritts / University of Iowa Electronic Music Studios
+Musical Instrument Samples (MIS)
+https://theremin.music.uiowa.edu/mis.html
+錄音庫允許將錄音用於各類項目。
+
+嗩吶、笛子、簫
+Zhen Li, Hao Zhou, Shusong Xing, Binhui Wang (2023)
+China traditional music instrument dataset (FolkMusic)
+https://doi.org/10.5281/zenodo.8012071
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+選用各目錄下的 audio_編號.mp3 獨奏片段並交叉淡化延音。suona 1013、1133、358、250、1127、1128，dizi 1293、377、579，dongxiao 641、1011、1013、64、1010、637、1015。
+
+錄音經截取、單聲道轉換、重采樣、移調、音量調整和淡入淡出，適配八鍵音域。鼓、八音盒和馬林巴使用合成音色。
+
+音頻引擎
+Google Oboe 1.10.0 · Apache 2.0
+https://github.com/google/oboe
+Oboe 與 LLVM 許可文本隨安裝包內置于 assets 目錄。
+
+
+
+笛子 6、7 鍵使用 Gorgoroth6669 的 DiZi Chinese Flute Sample 2.aif（CC0 1.0），截取、校音、淡入淡出。https://freesound.org/people/Gorgoroth6669/sounds/108242/
+
+八音简谱 · Zephyr · CC BY-SA 4.0
+https://ld246.com/article/1565622691312
+https://creativecommons.org/licenses/by-sa/4.0/
+上学歌 · 丢手绢 · 小兔子乖乖 · 拔萝卜 · 数鸭子 · 一分钱 · 海鸥
+八键简编、分句、节奏改编 / Adapted phrasing and rhythm for eight keys · CC BY-SA 4.0

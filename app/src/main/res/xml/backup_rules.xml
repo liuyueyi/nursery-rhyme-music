@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <include domain="file" path="pieces/" />
+    <include domain="sharedpref" path="practice.xml" />
+    <include domain="sharedpref" path="studio.xml" />
+</full-backup-content>
