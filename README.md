@@ -1,4 +1,10 @@
-# 童谣小钢琴 3.5
+# 童谣小钢琴 | Little Piano
+
+**语言 / Languages：** 简体中文 · [繁體中文](docs/readme/README.zh-TW.md) · [English](docs/readme/README.en.md) · [日本語](docs/readme/README.ja.md) · [한국어](docs/readme/README.ko.md) · [Français](docs/readme/README.fr.md) · [Deutsch](docs/readme/README.de.md) · [Español](docs/readme/README.es.md)
+
+童谣小钢琴是一款面向初学者的开源 Android 钢琴练习应用，支持离线曲谱跟弹、节奏游戏、自由演奏和作品录制。适用于 Android 7.0 及以上，无需注册账号。
+
+各语言页面提供功能、安装、隐私和授权概览；本页保留完整的使用与开发说明。
 
 [项目主页](https://liuyueyi.github.io/nursery-rhyme-music/) · [下载发行版](https://github.com/liuyueyi/nursery-rhyme-music/releases) · [曲库权利核查](docs/copyright-review.md)
 
@@ -23,7 +29,15 @@
 
 在仓库 Settings → Pages 中将 Build and deployment 的 Source 设为 **GitHub Actions**。[Pages 工作流](.github/workflows/pages.yml)在 `main` 分支的站点文件变化时部署，也可手动运行；部署后访问上方项目主页。若默认分支不是 `main`，请同步调整工作流的分支条件。首页上的下载链接在首次 Release 发布后生效。
 
-面向初学者的原生 Android 小钢琴。使用 Kotlin、Android Views、Canvas 和 C++ / Oboe，保留 SoundPool 兼容播放。支持 Android 7.0（API 24）及以上，无需网络、账号或麦克风权限。
+使用 Kotlin、Android Views、Canvas 和 C++ / Oboe，保留 SoundPool 兼容播放。应用无需网络、账号或麦克风权限。
+
+## 常见问题
+
+**需要联网或注册吗？** 应用本身可离线使用，无需注册；下载 APK 或通过第三方服务分享文件时可能需要联网。
+
+**录制会使用麦克风吗？** 不会。录制的是琴键事件和时间。卸载应用或清除数据会移除本机作品，系统备份和导出的副本可能单独保留。
+
+**曲库和音色也采用 MIT 许可证吗？** 不是。项目原创代码与曲谱、歌词、编配和采样等第三方内容的权利需要分别核查；见上方的版权及音色来源说明。
 
 <img src="docs/home34.png" width="30%" alt="音乐首页"> <img src="docs/newen34.png" width="30%" alt="世界曲库"> <img src="docs/records31.png" width="30%" alt="学习记录">
 

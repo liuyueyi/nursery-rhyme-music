@@ -29,7 +29,7 @@ jobs:
       - name: Prepare site
         run: |
           mkdir -p _site
-          cp docs/index.html docs/site.css docs/privacy-policy.html docs/home34.png docs/learn32.png docs/game32.png docs/records31.png _site/
+          cp docs/index.html docs/site.css docs/privacy-policy.html docs/llms.txt docs/sitemap.xml docs/home34.png docs/learn32.png docs/game32.png docs/records31.png _site/
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

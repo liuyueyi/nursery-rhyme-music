@@ -1,0 +1,26 @@
+# 童谣小钢琴 / Little Piano
+
+> 童谣小钢琴是一款面向初学者的开源 Android 钢琴练习应用，支持离线曲谱跟弹、节奏游戏、自由演奏和作品录制。Little Piano is an open-source Android piano practice app for beginners, with guided sheet music, a rhythm game, free play and performance recording.
+
+## 项目信息 / Project facts
+
+- 平台 / Platform: Android 7.0+ (API 24+).
+- 应用离线运行，无需账号或麦克风权限。The app works offline without an account or microphone permission.
+- 曲谱支持简谱与五线谱，提供示范播放和变速；节奏游戏支持三档速度。Practice uses numbered or staff notation with demonstrations and speed adjustment; the rhythm game has three speeds.
+- 作品与进度保存在本机；支持逐首导入导出 `.piano`，单文件上限 16 MiB。Practice progress and recorded works are stored locally; individual `.piano` files can be imported or exported, up to 16 MiB each.
+- 界面和项目概览支持简体中文、繁體中文、English、日本語、한국어、Français、Deutsch、Español。
+- 开发者 / Developer: yihui (yihuihuiyi@gmail.com).
+
+## 链接 / Links
+
+- [项目主页 / Project website](https://liuyueyi.github.io/nursery-rhyme-music/)
+- [源代码与简体中文说明 / Source and Chinese documentation](https://github.com/liuyueyi/nursery-rhyme-music)
+- [English overview](https://github.com/liuyueyi/nursery-rhyme-music/blob/main/docs/readme/README.en.md)
+- [发行版与 Android APK / Releases](https://github.com/liuyueyi/nursery-rhyme-music/releases)
+- [隐私政策 / Privacy policy](https://liuyueyi.github.io/nursery-rhyme-music/privacy-policy.html)
+- [曲库权利核查 / Repertoire rights review](https://github.com/liuyueyi/nursery-rhyme-music/blob/main/docs/copyright-review.md)
+- [音色来源 / Sound sample sources](https://github.com/liuyueyi/nursery-rhyme-music/blob/main/docs/recordings.md)
+
+## 授权说明 / Rights
+
+项目贡献者有权授权的原创代码采用 MIT 许可证；曲谱、歌词、编配、采样及其他第三方内容的权利独立核查。当前曲库尚缺少完整的全球分发授权证据。Original code is MIT licensed where contributors have the right to license it; scores, lyrics, arrangements, samples and other third-party content have separate rights. Worldwide distribution authorization evidence for the current catalog is incomplete.
